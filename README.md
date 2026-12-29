@@ -1,6 +1,6 @@
 ## Ubaldo Mattos
 
-### Software Engineering | Technical Leadership | AI-Driven Development
+### Technical Leadership | Agile Delivery | Software Engineering | AI-Driven Development | PSM | PSPO
 
 | |
 |:---|
