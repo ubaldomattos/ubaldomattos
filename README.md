@@ -4,11 +4,11 @@
 
 | |
 |:---|
-| **Bem-vindo ao meu GitHub!** <br><br> Sou profissional de tecnologia com mais de 20 anos de experiência em desenvolvimento de software, arquitetura de soluções, liderança técnica e gestão de projetos. <br><br> Tenho experiência com Java, Spring Boot, C/C++, PostgreSQL e soluções de missão crítica, incluindo sistemas para as áreas médica, industrial e de segurança. <br><br> Atualmente, meus interesses estão concentrados em Inteligência Artificial, desenvolvimento assistido por IA (*AI-Driven Development*), engenharia de software e metodologias ágeis. <br><br> Acredito na combinação entre experiência técnica, inovação e colaboração para construir soluções que gerem valor. <br><br> **Vamos nos conectar?** <br><br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:SEU_EMAIL@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) |
+| **Bem-vindo ao meu GitHub!** <br><br> Sou profissional de tecnologia com mais de 20 anos de experiência em desenvolvimento de software, arquitetura de soluções, liderança técnica e gestão de projetos. <br><br> Tenho experiência com Java, Spring Boot, C/C++, PostgreSQL e soluções de missão crítica, incluindo sistemas para as áreas médica, industrial e de segurança. <br><br> Atualmente, meus interesses estão concentrados em Inteligência Artificial, desenvolvimento assistido por IA (*AI-Driven Development*), engenharia de software e metodologias ágeis. <br><br> Acredito na combinação entre experiência técnica, inovação e colaboração para construir soluções que gerem valor. <br><br> **Vamos nos conectar?** <br><br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) |
 
 ---
 
-## 🚀 Featured Projects | Projetos em Destaque
+## 🚀 Meus Projetos Pessoais | My Personal Projects
 
 ### 📅 Task Manager
 Aplicação para gerenciamento de tarefas com calendário, persistência SQLite e interface com temas claro e escuro.
