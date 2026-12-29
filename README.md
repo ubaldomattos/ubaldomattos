@@ -49,8 +49,6 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ![Scrum Master](https://img.shields.io/badge/Scrum-Master-009688)
 ![Product Owner](https://img.shields.io/badge/Product-Owner-673AB7)
 
-![Product Owner](https://img.shields.io/badge/Product-Owner-Agile-009FDA)
-
 ![Project Management](https://img.shields.io/badge/Project-Management-1976D2)
 ![Backlog Refinement](https://img.shields.io/badge/Backlog-Refinement-6554C0)
 ![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0)
