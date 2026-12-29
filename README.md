@@ -16,8 +16,8 @@ Aplicação para gerenciamento de tarefas com calendário, persistência SQLite 
 [![Repository](https://img.shields.io/badge/GitHub-Task_Manager-black?logo=github)](https://github.com/ubaldomattos/task-manager)
 
 ### 🔄 Mini ETL Studio
-PT: Mini ETL Studio: importação, transformação, validação e carga de CSV em SQLite com Java 21 e Spring Boot<br>
-EN: Mini ETL Studio: importing, transforming, validating, and loading CSV data into SQLite using Java 21 and Spring Boot
+PT: Ferramenta de importação, validação e processamento de dados CSV, com Java 21, Spring Boot, SQLite e Spring Data JPA.
+EN: Tool for importing, validating, and processing CSV data, built with Java 21, Spring Boot, SQLite, and Spring Data JPA.
 
 [![Repository](https://img.shields.io/badge/GitHub-Mini_ETL_Studio-black?logo=github)](https://github.com/ubaldomattos/mini-etl-studio)
 
