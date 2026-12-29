@@ -11,7 +11,7 @@
 ## 🚀 Meus Projetos Pessoais | My Personal Projects
 
 ### 📅 Task Manager
-Aplicação para gerenciamento de tarefas com calendário, persistência SQLite e interface com temas claro e escuro.
+Aplicação para gerenciamento de tarefas com calendário, persistência SQLite e interface com temas claro e escuro.<br>
 *Task management application featuring a calendar, SQLite persistence, and an interface with light and dark themes.*
 
 [![Repository](https://img.shields.io/badge/GitHub-Task_Manager-black?logo=github)](https://github.com/ubaldomattos/task-manager)
@@ -23,8 +23,8 @@ Ferramenta de importação, validação e processamento de dados CSV, com Java 2
 [![Repository](https://img.shields.io/badge/GitHub-Mini_ETL_Studio-black?logo=github)](https://github.com/ubaldomattos/mini-etl-studio)
 
 ### 📦 Stock Manager
-Sistema de controle de estoque: produtos, entradas e saídas, histórico com estorno, alertas de estoque mínimo e relatórios (Java 21, Spring Boot, SQLite)
-*Inventory control system: products, inflows and outflows, transaction history with reversal capabilities, minimum stock alerts, and reports (Java 21, Spring Boot, SQLite)*
+Sistema de controle de estoque: produtos, entradas e saídas, histórico com estorno, alertas de estoque mínimo e relatórios (Java 21, Spring Boot, SQLite).<br>
+*Inventory control system: products, inflows and outflows, transaction history with reversal capabilities, minimum stock alerts, and reports (Java 21, Spring Boot, SQLite)*.<br>
 
 [![Repository](https://img.shields.io/badge/GitHub-Stock_Manager-black?logo=github)](https://github.com/ubaldomattos/stock-manager)
 
