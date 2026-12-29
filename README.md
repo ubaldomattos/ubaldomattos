@@ -41,6 +41,7 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
 ![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
 ![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
+![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
 
 ---
 
