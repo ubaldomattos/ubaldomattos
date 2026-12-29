@@ -1,4 +1,4 @@
-## 👋 Olá! Eu sou Ubaldo Mattos
+## Ubaldo Mattos
 
 ### Software Engineering | Technical Leadership | AI-Driven Development
 
