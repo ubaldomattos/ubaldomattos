@@ -34,6 +34,7 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
+![GitLab](https://img.shields.io/badge/GitLab-Projects-orange?logo=gitlab)
 
 
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
