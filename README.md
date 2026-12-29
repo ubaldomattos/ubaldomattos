@@ -36,12 +36,11 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-green?logo=springboot)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql)
-![SQLite](https://img.shields.io/badge/SQLite-Database-blue?logo=sqlite)
+![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
+![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
 ![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
-![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
-![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
 
 ---
 
