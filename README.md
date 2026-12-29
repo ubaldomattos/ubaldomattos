@@ -40,6 +40,7 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
 ![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
+![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
 
 ---
 
