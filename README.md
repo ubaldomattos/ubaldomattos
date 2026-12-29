@@ -42,6 +42,25 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
 ![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
 
+![Django](https://img.shields.io/badge/Django-Framework-092E20?logo=django&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-IDE-2C2255?logo=eclipseide&logoColor=white)
+![SDLC](https://img.shields.io/badge/SDLC-Software_Lifecycle-4479A1)
+![JavaScript](https://img.shields.io/badge/JavaScript-Language-F7DF1E?logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-Library-0769AD?logo=jquery&logoColor=white)
+![Software Documentation](https://img.shields.io/badge/Software-Documentation-607D8B)
+![Scrum](https://img.shields.io/badge/Scrum-Agile-009FDA)
+![Backlog Refinement](https://img.shields.io/badge/Backlog-Refinement-6554C0)
+![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0)
+![Python](https://img.shields.io/badge/Python-Language-3776AB?logo=python&logoColor=white)
+![Digital Image Acquisition](https://img.shields.io/badge/Digital_Image-Acquisition-00838F)
+![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
+![Jira](https://img.shields.io/badge/Jira-Project_Management-0052CC?logo=jira&logoColor=white)
+![Kiro](https://img.shields.io/badge/Kiro-AI_IDE-7C3AED)
+![Project Management](https://img.shields.io/badge/Project-Management-1976D2)
+![Scrum Master](https://img.shields.io/badge/Scrum-Master-009688)
+![Product Owner](https://img.shields.io/badge/Product-Owner-673AB7)
+![C++ Builder](https://img.shields.io/badge/C%2B%2B_Builder-IDE-00599C)
+
 ---
 
 ## 📂 All Repositories
