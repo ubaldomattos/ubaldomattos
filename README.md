@@ -1,5 +1,55 @@
 ## Hi there 👋
 
+
+# 👋 Olá! Eu sou Ubaldo Mattos
+
+### Software Engineering | Technical Leadership | AI-Driven Development
+
+| |
+|:---|
+| **Bem-vindo ao meu GitHub!** <br><br> Sou profissional de tecnologia com mais de 20 anos de experiência em desenvolvimento de software, arquitetura de soluções, liderança técnica e gestão de projetos. <br><br> Tenho experiência com Java, Spring Boot, C/C++, PostgreSQL e soluções de missão crítica, incluindo sistemas para as áreas médica, industrial e de segurança. <br><br> Atualmente, meus interesses estão concentrados em Inteligência Artificial, desenvolvimento assistido por IA (*AI-Driven Development*), engenharia de software e metodologias ágeis. <br><br> Acredito na combinação entre experiência técnica, inovação e colaboração para construir soluções que gerem valor. <br><br> **Vamos nos conectar?** <br><br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:SEU_EMAIL@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-Follow-purple?logo=instagram)](https://www.instagram.com/SEU_USUARIO/) |
+
+---
+
+## 🚀 Featured Projects | Projetos em Destaque
+
+### 📅 Task Manager
+Aplicação para gerenciamento de tarefas com calendário, persistência SQLite e interface com temas claro e escuro.
+
+[![Repository](https://img.shields.io/badge/GitHub-Task_Manager-black?logo=github)](https://github.com/ubaldomattos/task-manager)
+
+### 🔄 Mini ETL Studio
+Ferramenta de importação, validação e processamento de dados CSV, com Java 21, Spring Boot, SQLite e Spring Data JPA.
+
+[![Repository](https://img.shields.io/badge/GitHub-Mini_ETL_Studio-black?logo=github)](https://github.com/ubaldomattos/mini-etl-studio)
+
+---
+
+## 🛠️ Technologies & Tools
+
+![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-green?logo=springboot)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql)
+![SQLite](https://img.shields.io/badge/SQLite-Database-blue?logo=sqlite)
+![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
+![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
+
+---
+
+## 📂 All Repositories
+
+Explore my projects and experiments:
+
+- [Task Manager](https://github.com/ubaldomattos/task-manager)
+- [Mini ETL Studio](https://github.com/ubaldomattos/mini-etl-studio)
+
+---
+
+*Building solutions. Sharing knowledge. Constantly evolving.* 🚀
+
+
 <!--
 **ubaldomattos/ubaldomattos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
