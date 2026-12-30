@@ -13,7 +13,7 @@ Minha trajetória também inclui sólida experiência técnica em engenharia de 
 Atualmente, também estou aprofundando meus conhecimentos em Inteligência Artificial e desenvolvimento assistido por IA (*AI-Driven Development*), explorando novas formas de integrar IA ao ciclo de vida do desenvolvimento de software.
 
 **Vamos nos conectar e compartilhar conhecimento!**
-
+<br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531994648252) 
 ---
 
 ### 🇺🇸 Welcome to my GitHub!
@@ -27,9 +27,6 @@ My background also includes extensive technical experience in software engineeri
 I am also expanding my knowledge of Artificial Intelligence and AI-Driven Development, exploring new ways to integrate AI into the software development lifecycle.
 
 **Let's connect and share knowledge!**
-
-<br><br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531994648252) 
-
 
 ---
 
