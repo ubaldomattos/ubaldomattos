@@ -31,7 +31,15 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ---
 
 ## 🛠️ Technologies & Tools
-
+<!-- 
+Eu organizaria as tecnologias em grupos:
+- Languages: Java, C++, JavaScript, SQL.
+- Frameworks: Spring Boot, Hibernate, Django.
+- DevOps: GitHub, GitLab, Jenkins, Azure DevOps, Terraform.
+- AI: Kiro, LLM, AI-Assisted Development.
+- Management: Scrum, SAFe, SDLC.
+-->
+DevOps:
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
 ![GitLab](https://img.shields.io/badge/GitLab-Projects-orange?logo=gitlab)
@@ -75,9 +83,9 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ![Eclipse](https://img.shields.io/badge/Eclipse-IDE-2C2255?logo=eclipseide&logoColor=white)
 ![C++ Builder](https://img.shields.io/badge/C%2B%2B_Builder-IDE-00599C)
 ![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?logo=visualstudiocode&logoColor=white)
-
+<!-- 
 ---
-<!--  
+ 
 ## 📂 All Repositories
 
 Explore my projects and experiments:
@@ -85,8 +93,9 @@ Explore my projects and experiments:
 - [Task Manager](https://github.com/ubaldomattos/task-manager)
 - [Mini ETL Studio](https://github.com/ubaldomattos/mini-etl-studio)
 - [Stock Manager](https://github.com/ubaldomattos/stock-manager)
- -->
+ 
 ---
+-->
 
 *Building solutions. Sharing knowledge. Constantly evolving.* 🚀
 
