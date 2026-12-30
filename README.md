@@ -47,9 +47,12 @@ Git:<br>
 DevOps:<br>
 ![Jira](https://img.shields.io/badge/Jira-Project_Management-0052CC?logo=jira&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-Tools-0078D7?logo=azuredevops&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
 ![Octopus Deploy](https://img.shields.io/badge/Octopus_Deploy-Deployment-2F93E0?logo=octopusdeploy&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-Monitoring-F46800?logo=grafana&logoColor=white)
+
+Infrastructure:<br>
+![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
 
 Languages:<br>
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
@@ -62,7 +65,6 @@ Languages:<br>
 FrameWorks:<br>
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-green?logo=springboot)
 ![pgAdmin](https://img.shields.io/badge/pgAdmin-PostgreSQL_Tool-336791)
-![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
 ![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-Framework-092E20?logo=django&logoColor=white)
 <!-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql) -->
