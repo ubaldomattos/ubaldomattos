@@ -33,9 +33,9 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ## 🛠️ Technologies & Tools
 <!-- 
 Eu organizaria as tecnologias em grupos:
+- DevOps: GitHub, GitLab, Jenkins, Azure DevOps, Terraform.
 - Languages: Java, C++, JavaScript, SQL.
 - Frameworks: Spring Boot, Hibernate, Django.
-- DevOps: GitHub, GitLab, Jenkins, Azure DevOps, Terraform.
 - AI: Kiro, LLM, AI-Assisted Development.
 - Management: Scrum, SAFe, SDLC.
 -->
@@ -43,12 +43,19 @@ DevOps:
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
 ![GitLab](https://img.shields.io/badge/GitLab-Projects-orange?logo=gitlab)
+![Jira](https://img.shields.io/badge/Jira-Project_Management-0052CC?logo=jira&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-Tools-0078D7?logo=azuredevops&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
+![Octopus Deploy](https://img.shields.io/badge/Octopus_Deploy-Deployment-2F93E0?logo=octopusdeploy&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-Monitoring-F46800?logo=grafana&logoColor=white)
 
-
+Languages
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus)
 ![Python](https://img.shields.io/badge/Python-Language-3776AB?logo=python&logoColor=white)
-![Digital Image Acquisition](https://img.shields.io/badge/Digital_Image-Acquisition-00838F)
+![JavaScript](https://img.shields.io/badge/JavaScript-Language-F7DF1E?logo=javascript&logoColor=black)
+![jQuery](https://img.shields.io/badge/jQuery-Library-0769AD?logo=jquery&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Database-4479A1?logo=postgresql&logoColor=white)
 
 ![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
 ![Kiro](https://img.shields.io/badge/Kiro-AI_IDE-7C3AED)
@@ -71,18 +78,15 @@ DevOps:
 ![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
 ![Software Documentation](https://img.shields.io/badge/Software-Documentation-607D8B)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-Language-F7DF1E?logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-Library-0769AD?logo=jquery&logoColor=white)
 
-![Jira](https://img.shields.io/badge/Jira-Project_Management-0052CC?logo=jira&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-Tools-0078D7?logo=azuredevops&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
-![Octopus Deploy](https://img.shields.io/badge/Octopus_Deploy-Deployment-2F93E0?logo=octopusdeploy&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-Monitoring-F46800?logo=grafana&logoColor=white)
+
 
 ![Eclipse](https://img.shields.io/badge/Eclipse-IDE-2C2255?logo=eclipseide&logoColor=white)
 ![C++ Builder](https://img.shields.io/badge/C%2B%2B_Builder-IDE-00599C)
 ![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?logo=visualstudiocode&logoColor=white)
+
+
+![Digital Image Acquisition](https://img.shields.io/badge/Digital_Image-Acquisition-00838F)
 <!-- 
 ---
  
