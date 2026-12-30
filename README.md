@@ -39,17 +39,17 @@ Eu organizaria as tecnologias em grupos:
 - AI: Kiro, LLM, AI-Assisted Development.
 - Management: Scrum, SAFe, SDLC.
 -->
-DevOps:<br>
+Git:<br>
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
+![GitLab](https://img.shields.io/badge/GitLab-Projects-orange?logo=gitlab)
+
+DevOps:<br>
 ![Jira](https://img.shields.io/badge/Jira-Project_Management-0052CC?logo=jira&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-Tools-0078D7?logo=azuredevops&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
 ![Octopus Deploy](https://img.shields.io/badge/Octopus_Deploy-Deployment-2F93E0?logo=octopusdeploy&logoColor=white)
-<!--
-![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
-![GitLab](https://img.shields.io/badge/GitLab-Projects-orange?logo=gitlab)
 ![Grafana](https://img.shields.io/badge/Grafana-Monitoring-F46800?logo=grafana&logoColor=white)
--->
 
 Languages:<br>
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
