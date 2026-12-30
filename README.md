@@ -8,6 +8,12 @@
 
 ---
 
+AI-Driven Software Engineering
+
+Atualmente...
+
+---
+
 ## 🚀 Meus Projetos Pessoais | My Personal Projects
 
 ### 📅 Task Manager
