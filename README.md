@@ -39,7 +39,7 @@ Eu organizaria as tecnologias em grupos:
 - AI: Kiro, LLM, AI-Assisted Development.
 - Management: Scrum, SAFe, SDLC.
 -->
-DevOps:
+<!-- DevOps: -->
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
 ![GitLab](https://img.shields.io/badge/GitLab-Projects-orange?logo=gitlab)
