@@ -23,7 +23,7 @@ I am an IT professional with over 20 years of experience, focused on **Agile Del
 
 I am particularly interested in **Scrum Master, Product Owner, and Agile Delivery roles**, helping teams evolve, prioritize backlogs, continuously improve processes, and deliver business value.
 
-My background also includes extensive technical experience in software engineering, solution architecture, and mission-critical systems development, working with technologies such as Java, Spring Boot, C/C++, PostgreSQL, and DICOM 3.0 across healthcare-[see an example](http://www.mira.med.br/mplayer/)-, geoespacial positioning, mining, education, and security sectors.
+My background also includes extensive technical experience in software engineering, solution architecture, and mission-critical systems development, working with technologies such as Java, Spring Boot, C/C++, PostgreSQL, and DICOM 3.0 across healthcare -[see an example](http://www.mira.med.br/mplayer/)-, geoespacial positioning, mining, education, and security sectors.
 
 I am also expanding my knowledge of Artificial Intelligence and AI-Driven Development, exploring new ways to integrate AI into the software development lifecycle.
 
