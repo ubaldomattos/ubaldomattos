@@ -39,14 +39,7 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ---
 
 ## 🛠️ Technologies & Tools
-<!-- 
-Eu organizaria as tecnologias em grupos:
-- DevOps: GitHub, GitLab, Jenkins, Azure DevOps, Terraform.
-- Languages: Java, C++, JavaScript, SQL.
-- Frameworks: Spring Boot, Hibernate, Django.
-- AI: Kiro, LLM, AI-Assisted Development.
-- Management: Scrum, SAFe, SDLC.
--->
+
 Management:<br>
 ![Scrum](https://img.shields.io/badge/Scrum-Agile-009FDA)
 ![Scrum Master](https://img.shields.io/badge/Scrum-Master-009688)
