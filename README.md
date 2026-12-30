@@ -2,8 +2,6 @@
 
 ### Technical Leadership | Agile Delivery | PSM | PSPO | AI-Driven Development | Software Engineering 
 
-| |
-|:---|
 ### 🇧🇷 Bem-vindo ao meu GitHub!
 
 Sou profissional de tecnologia com mais de 20 anos de experiência, com foco em **Agile Delivery, liderança de equipes e gestão de produtos e projetos de software**.
