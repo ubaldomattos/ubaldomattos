@@ -51,7 +51,7 @@ Eu organizaria as tecnologias em grupos:
 ![Grafana](https://img.shields.io/badge/Grafana-Monitoring-F46800?logo=grafana&logoColor=white)
 -->
 
-Languages
+<!-- Languages: -->
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus)
 ![Python](https://img.shields.io/badge/Python-Language-3776AB?logo=python&logoColor=white)
@@ -59,40 +59,40 @@ Languages
 ![jQuery](https://img.shields.io/badge/jQuery-Library-0769AD?logo=jquery&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Database-4479A1?logo=postgresql&logoColor=white)
 
-![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
-![Kiro](https://img.shields.io/badge/Kiro-AI_IDE-7C3AED)
-
-![Scrum](https://img.shields.io/badge/Scrum-Agile-009FDA)
-![Scrum Master](https://img.shields.io/badge/Scrum-Master-009688)
-![Product Owner](https://img.shields.io/badge/Product-Owner-673AB7)
-
-![Project Management](https://img.shields.io/badge/Project-Management-1976D2)
-![Backlog Refinement](https://img.shields.io/badge/Backlog-Refinement-6554C0)
-![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0)
-
+<!-- FrameWorks: -->
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-green?logo=springboot)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql)
 ![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
 ![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-Framework-092E20?logo=django&logoColor=white)
 
-![SDLC](https://img.shields.io/badge/SDLC-Software_Lifecycle-4479A1)
-![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
-![Software Documentation](https://img.shields.io/badge/Software-Documentation-607D8B)
+<!-- AI: -->
+![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
+![Kiro](https://img.shields.io/badge/Kiro-AI_IDE-7C3AED)
+![LLM](https://img.shields.io/badge/LLM-Large_Language_Models-10A37F)
+![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-AI_Coding-7C3AED)
 
-
-
-
+<!-- IDEs -->
 ![Eclipse](https://img.shields.io/badge/Eclipse-IDE-2C2255?logo=eclipseide&logoColor=white)
 ![C++ Builder](https://img.shields.io/badge/C%2B%2B_Builder-IDE-00599C)
 ![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?logo=visualstudiocode&logoColor=white)
 
+<!-- Management: -->
+![Scrum](https://img.shields.io/badge/Scrum-Agile-009FDA)
+![Scrum Master](https://img.shields.io/badge/Scrum-Master-009688)
+![Product Owner](https://img.shields.io/badge/Product-Owner-673AB7)
+![Project Management](https://img.shields.io/badge/Project-Management-1976D2)
+![Backlog Refinement](https://img.shields.io/badge/Backlog-Refinement-6554C0)
+![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0)
+![SDLC](https://img.shields.io/badge/SDLC-Software_Lifecycle-4479A1)
+![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
+![Software Documentation](https://img.shields.io/badge/Software-Documentation-607D8B)
 
-![Digital Image Acquisition](https://img.shields.io/badge/Digital_Image-Acquisition-00838F)
+<!-- ![Digital Image Acquisition](https://img.shields.io/badge/Digital_Image-Acquisition-00838F) -->
+
 <!-- 
 ---
- 
-## 📂 All Repositories
+ ## 📂 All Repositories
 
 Explore my projects and experiments:
 
@@ -104,8 +104,6 @@ Explore my projects and experiments:
 -->
 
 *Building solutions. Sharing knowledge. Constantly evolving.* 🚀
-
-
 
 <!--
 **ubaldomattos/ubaldomattos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
