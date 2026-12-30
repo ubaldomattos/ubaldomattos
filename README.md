@@ -90,7 +90,7 @@ Languages:<br>
 ![jQuery](https://img.shields.io/badge/jQuery-Library-0769AD?logo=jquery&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Database-4479A1?logo=postgresql&logoColor=white)
 
-FrameWorks:<br>
+Frameworks:<br>
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-green?logo=springboot)
 ![pgAdmin](https://img.shields.io/badge/pgAdmin-PostgreSQL_Tool-336791)
 ![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
