@@ -4,7 +4,7 @@
 
 | |
 |:---|
-| ### 🇧🇷 Bem-vindo ao meu GitHub!
+### 🇧🇷 Bem-vindo ao meu GitHub!
 
 Sou profissional de tecnologia com mais de 20 anos de experiência, com foco em **Agile Delivery, liderança de equipes e gestão de produtos e projetos de software**.
 
@@ -30,7 +30,7 @@ I am also expanding my knowledge of Artificial Intelligence and AI-Driven Develo
 
 **Let's connect and share knowledge!**
 
-<br><br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531994648252) |
+<br><br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531994648252) 
 
 
 ---
