@@ -39,7 +39,7 @@ Eu organizaria as tecnologias em grupos:
 - AI: Kiro, LLM, AI-Assisted Development.
 - Management: Scrum, SAFe, SDLC.
 -->
-<!-- DevOps:<br> -->
+DevOps:<br>
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![Jira](https://img.shields.io/badge/Jira-Project_Management-0052CC?logo=jira&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-Tools-0078D7?logo=azuredevops&logoColor=white)
@@ -51,7 +51,7 @@ Eu organizaria as tecnologias em grupos:
 ![Grafana](https://img.shields.io/badge/Grafana-Monitoring-F46800?logo=grafana&logoColor=white)
 -->
 
-<!-- Languages:<br> -->
+Languages:<br>
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus)
 ![Python](https://img.shields.io/badge/Python-Language-3776AB?logo=python&logoColor=white)
@@ -59,25 +59,25 @@ Eu organizaria as tecnologias em grupos:
 ![jQuery](https://img.shields.io/badge/jQuery-Library-0769AD?logo=jquery&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Database-4479A1?logo=postgresql&logoColor=white)
 
-<!-- FrameWorks:<br> -->
+FrameWorks:<br>
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-green?logo=springboot)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql)
 ![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
 ![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-Framework-092E20?logo=django&logoColor=white)
 
-<!-- AI:<br> -->
+AI:<br>
 ![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
 ![Kiro](https://img.shields.io/badge/Kiro-AI_IDE-7C3AED)
 ![LLM](https://img.shields.io/badge/LLM-Large_Language_Models-10A37F)
 ![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-AI_Coding-7C3AED)
 
-<!-- IDEs -->
+IDEs:<br>
 ![Eclipse](https://img.shields.io/badge/Eclipse-IDE-2C2255?logo=eclipseide&logoColor=white)
 ![C++ Builder](https://img.shields.io/badge/C%2B%2B_Builder-IDE-00599C)
 ![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?logo=visualstudiocode&logoColor=white)
 
-<!-- Management:<br> -->
+Management:<br>
 ![Scrum](https://img.shields.io/badge/Scrum-Agile-009FDA)
 ![Scrum Master](https://img.shields.io/badge/Scrum-Master-009688)
 ![Product Owner](https://img.shields.io/badge/Product-Owner-673AB7)
