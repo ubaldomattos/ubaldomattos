@@ -45,10 +45,10 @@ Eu organizaria as tecnologias em grupos:
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-Tools-0078D7?logo=azuredevops&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
 ![Octopus Deploy](https://img.shields.io/badge/Octopus_Deploy-Deployment-2F93E0?logo=octopusdeploy&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-Monitoring-F46800?logo=grafana&logoColor=white)
 <!--
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
 ![GitLab](https://img.shields.io/badge/GitLab-Projects-orange?logo=gitlab)
+![Grafana](https://img.shields.io/badge/Grafana-Monitoring-F46800?logo=grafana&logoColor=white)
 -->
 
 Languages
