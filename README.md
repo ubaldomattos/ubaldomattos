@@ -39,6 +39,20 @@ Eu organizaria as tecnologias em grupos:
 - AI: Kiro, LLM, AI-Assisted Development.
 - Management: Scrum, SAFe, SDLC.
 -->
+Management:<br>
+![Scrum](https://img.shields.io/badge/Scrum-Agile-009FDA)
+![Scrum Master](https://img.shields.io/badge/Scrum-Master-009688)
+![Product Owner](https://img.shields.io/badge/Product-Owner-673AB7)
+![SAFe](https://img.shields.io/badge/SAFe-Scaled_Agile_Framework-0072C6)
+![Backlog Refinement](https://img.shields.io/badge/Backlog-Refinement-6554C0)
+![Project Management](https://img.shields.io/badge/Project-Management-1976D2)
+
+<!-- ![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0) -->
+
+Software Engineering & Processes:<br>
+![SDLC](https://img.shields.io/badge/SDLC-Software_Lifecycle-4479A1)
+![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
+
 Git:<br>
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
@@ -79,20 +93,6 @@ IDEs:<br>
 ![Eclipse](https://img.shields.io/badge/Eclipse-IDE-2C2255?logo=eclipseide&logoColor=white)
 ![C++ Builder](https://img.shields.io/badge/C%2B%2B_Builder-IDE-00599C)
 ![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?logo=visualstudiocode&logoColor=white)
-
-Management:<br>
-![Scrum](https://img.shields.io/badge/Scrum-Agile-009FDA)
-![Scrum Master](https://img.shields.io/badge/Scrum-Master-009688)
-![Product Owner](https://img.shields.io/badge/Product-Owner-673AB7)
-![SAFe](https://img.shields.io/badge/SAFe-Scaled_Agile_Framework-0072C6)
-![Backlog Refinement](https://img.shields.io/badge/Backlog-Refinement-6554C0)
-![Project Management](https://img.shields.io/badge/Project-Management-1976D2)
-
-<!-- ![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0) -->
-
-Software Engineering & Processes:<br>
-![SDLC](https://img.shields.io/badge/SDLC-Software_Lifecycle-4479A1)
-![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
 
 <!-- ![Software Documentation](https://img.shields.io/badge/Software-Documentation-607D8B) -->
 
