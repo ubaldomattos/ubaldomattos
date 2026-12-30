@@ -88,7 +88,7 @@ Management:<br>
 
 <!-- ![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0) -->
 
-Design Patterns:<br>
+Software Engineering & Processes:<br>
 ![SDLC](https://img.shields.io/badge/SDLC-Software_Lifecycle-4479A1)
 ![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
 
