@@ -77,7 +77,7 @@ Sistema de controle de estoque: produtos, entradas e saídas, histórico com est
 ![VS Code](https://img.shields.io/badge/VS_Code-IDE-007ACC?logo=visualstudiocode&logoColor=white)
 
 ---
-
+<!--  
 ## 📂 All Repositories
 
 Explore my projects and experiments:
@@ -85,7 +85,7 @@ Explore my projects and experiments:
 - [Task Manager](https://github.com/ubaldomattos/task-manager)
 - [Mini ETL Studio](https://github.com/ubaldomattos/mini-etl-studio)
 - [Stock Manager](https://github.com/ubaldomattos/stock-manager)
-
+ -->
 ---
 
 *Building solutions. Sharing knowledge. Constantly evolving.* 🚀
