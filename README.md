@@ -8,7 +8,7 @@
 
 ---
 
-## AI-Driven Software Engineering
+## 🤖 AI-Driven Software Engineering
 
 Atualmente tenho estudado bastante o desenvolvimento de funcionalidades de software, desde a leitura da história do usuário, passando pelo desenvolvimento, testes, análise de QA e deploy, tudo feito usando a IDE agêntica Kiro, da AWS.<br>
 *I have recently been focusing extensively on the development of software features—from interpreting user stories through to development, testing, QA analysis, and deployment—all carried out using Kiro, an agentic IDE from AWS.*
