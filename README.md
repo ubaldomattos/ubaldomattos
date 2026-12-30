@@ -83,8 +83,10 @@ Eu organizaria as tecnologias em grupos:
 ![Product Owner](https://img.shields.io/badge/Product-Owner-673AB7)
 ![Project Management](https://img.shields.io/badge/Project-Management-1976D2)
 ![Backlog Refinement](https://img.shields.io/badge/Backlog-Refinement-6554C0)
-![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0)
 
+<!-- ![Team Leadership](https://img.shields.io/badge/Team-Leadership-1565C0) -->
+
+Design Patterns:<br>
 ![SDLC](https://img.shields.io/badge/SDLC-Software_Lifecycle-4479A1)
 ![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
 ![Software Documentation](https://img.shields.io/badge/Software-Documentation-607D8B)
