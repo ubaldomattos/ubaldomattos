@@ -53,6 +53,12 @@ Software Engineering & Processes:<br>
 ![SDLC](https://img.shields.io/badge/SDLC-Software_Lifecycle-4479A1)
 ![ISO 12207](https://img.shields.io/badge/ISO-12207-455A64)
 
+AI:<br>
+![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
+![Kiro](https://img.shields.io/badge/Kiro-AI_IDE-7C3AED)
+![LLM](https://img.shields.io/badge/LLM-Large_Language_Models-10A37F)
+![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-AI_Coding-7C3AED)
+
 Git:<br>
 ![Git](https://img.shields.io/badge/Git-Version_Control-orange?logo=git)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-black?logo=github)
@@ -82,12 +88,6 @@ FrameWorks:<br>
 ![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-Framework-092E20?logo=django&logoColor=white)
 <!-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql) -->
-
-AI:<br>
-![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
-![Kiro](https://img.shields.io/badge/Kiro-AI_IDE-7C3AED)
-![LLM](https://img.shields.io/badge/LLM-Large_Language_Models-10A37F)
-![AI-Assisted Development](https://img.shields.io/badge/AI--Assisted_Development-AI_Coding-7C3AED)
 
 IDEs:<br>
 ![Eclipse](https://img.shields.io/badge/Eclipse-IDE-2C2255?logo=eclipseide&logoColor=white)
