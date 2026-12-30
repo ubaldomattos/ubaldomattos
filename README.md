@@ -62,10 +62,10 @@ Languages:<br>
 FrameWorks:<br>
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-green?logo=springboot)
 ![pgAdmin](https://img.shields.io/badge/pgAdmin-PostgreSQL_Tool-336791)
-<!-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql) -->
 ![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?logo=docker&logoColor=white)
 ![DICOM](https://img.shields.io/badge/DICOM-Medical_Imaging-0078D4?logo=dicom&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-Framework-092E20?logo=django&logoColor=white)
+<!-- ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?logo=postgresql) -->
 
 AI:<br>
 ![AI](https://img.shields.io/badge/AI-Driven_Development-purple)
