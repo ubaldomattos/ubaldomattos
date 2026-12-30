@@ -8,7 +8,7 @@ Sou profissional de tecnologia com mais de 20 anos de experiência, com foco em 
 
 Tenho interesse especial em atuar como **Scrum Master, Product Owner ou em posições de Agile Delivery**, contribuindo para a evolução dos times, priorização de backlogs, melhoria contínua de processos e entrega de valor ao negócio.
 
-Minha trajetória também inclui sólida experiência técnica em engenharia de software, arquitetura de soluções e desenvolvimento de sistemas de missão crítica, utilizando tecnologias como Java, Spring Boot, C/C++, PostgreSQL e DICOM 3.0, em setores como saúde, indústria, mineração, educação e segurança.
+Minha trajetória também inclui sólida experiência técnica em engenharia de software, arquitetura de soluções e desenvolvimento de sistemas de missão crítica, utilizando tecnologias como Java, Spring Boot, C/C++, PostgreSQL e DICOM 3.0, em setores como medicina ([veja um exemplo])(http://www.mira.med.br/mplayer/), indústria, mineração, educação e segurança.
 
 Atualmente, também estou aprofundando meus conhecimentos em Inteligência Artificial e desenvolvimento assistido por IA (*AI-Driven Development*), explorando novas formas de integrar IA ao ciclo de vida do desenvolvimento de software.
 
