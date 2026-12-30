@@ -4,7 +4,34 @@
 
 | |
 |:---|
-| **Bem-vindo ao meu GitHub!** <br><br>Sou profissional de tecnologia com mais de 20 anos de experiência em desenvolvimento de software, arquitetura de soluções, liderança técnica e gestão de projetos. <br><br> Tenho experiência com Java, Spring Boot, C/C++, PostgreSQL, DICOM 3.0, e soluções de missão crítica, incluindo sistemas para as áreas médica, industrial, posicionamento geoespacial, mineração, educacional e de segurança. <br><br> Atualmente, meus interesses estão concentrados em Inteligência Artificial, desenvolvimento assistido por IA (*AI-Driven Development*) em IDE Kiro (AWS), engenharia de software e metodologias ágeis. **Vamos nos conectar?** <br><br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531994648252) |
+| ### 🇧🇷 Bem-vindo ao meu GitHub!
+
+Sou profissional de tecnologia com mais de 20 anos de experiência, com foco em **Agile Delivery, liderança de equipes e gestão de produtos e projetos de software**.
+
+Tenho interesse especial em atuar como **Scrum Master, Product Owner ou em posições de Agile Delivery**, contribuindo para a evolução dos times, priorização de backlogs, melhoria contínua de processos e entrega de valor ao negócio.
+
+Minha trajetória também inclui sólida experiência técnica em engenharia de software, arquitetura de soluções e desenvolvimento de sistemas de missão crítica, utilizando tecnologias como Java, Spring Boot, C/C++, PostgreSQL e DICOM 3.0, em setores como saúde, indústria, mineração, educação e segurança.
+
+Atualmente, também estou aprofundando meus conhecimentos em Inteligência Artificial e desenvolvimento assistido por IA (*AI-Driven Development*), explorando novas formas de integrar IA ao ciclo de vida do desenvolvimento de software.
+
+**Vamos nos conectar e compartilhar conhecimento!**
+
+---
+
+### 🇺🇸 Welcome to my GitHub!
+
+I am an IT professional with over 20 years of experience, focused on **Agile Delivery, team leadership, and software product and project management**.
+
+I am particularly interested in **Scrum Master, Product Owner, and Agile Delivery roles**, helping teams evolve, prioritize backlogs, continuously improve processes, and deliver business value.
+
+My background also includes extensive technical experience in software engineering, solution architecture, and mission-critical systems development, working with technologies such as Java, Spring Boot, C/C++, PostgreSQL, and DICOM 3.0 across healthcare, industrial, mining, education, and security sectors.
+
+I am also expanding my knowledge of Artificial Intelligence and AI-Driven Development, exploring new ways to integrate AI into the software development lifecycle.
+
+**Let's connect and share knowledge!**
+
+<br><br> [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531994648252) |
+
 
 ---
 
