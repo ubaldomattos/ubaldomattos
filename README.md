@@ -10,6 +10,8 @@ Tenho interesse especial em atuar como **Scrum Master, Product Owner ou em posi�
 
 Minha trajetória também inclui sólida experiência técnica em engenharia de software, arquitetura de soluções e desenvolvimento de sistemas de missão crítica, utilizando tecnologias como Java, Spring Boot, C/C++, PostgreSQL e DICOM 3.0, em setores como medicina (<a href="http://www.mira.med.br/mplayer/" target="_blank" rel="noopener noreferrer">veja um exemplo</a>), posicionamento geoespacial, mineração, educação e segurança.
 
+Minha trajetória também inclui sólida experiência técnica em engenharia de software, arquitetura de soluções e desenvolvimento de sistemas de missão crítica, utilizando tecnologias como Java, Spring Boot, C/C++, PostgreSQL e DICOM 3.0, em setores como medicina ([veja um exemplo](http://www.mira.med.br/mplayer/)), posicionamento geoespacial, mineração, educação e segurança.
+
 Atualmente, também estou aprofundando meus conhecimentos em Inteligência Artificial e desenvolvimento assistido por IA (*AI-Driven Development*), explorando novas formas de integrar IA ao ciclo de vida do desenvolvimento de software.
 
 **Vamos nos conectar e compartilhar conhecimento!**
