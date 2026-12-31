@@ -14,7 +14,7 @@ Atualmente, também estou aprofundando meus conhecimentos em Inteligência Artif
 
 **Vamos nos conectar e compartilhar conhecimento!**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) [![Google Chat](https://img.shields.io/badge/Google_Chat-Contact-34A853?logo=googlechat&logoColor=white)](https://mail.google.com/chat/u/0/#chat/space/ tronks@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531994648252) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos) [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo) [![Google Chat](https://img.shields.io/badge/Google_Chat-Contact-34A853?logo=googlechat&logoColor=white)](https://mail.google.com/chat/u/0/#chat/space/ ulisses0205@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531994648252) 
 ---
 
 ### 🇺🇸 Welcome to my GitHub!
