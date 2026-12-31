@@ -8,7 +8,7 @@ Sou profissional de tecnologia com mais de 20 anos de experiência, com foco em 
 
 Tenho interesse especial em atuar como **Scrum Master, Product Owner ou em posições de Agile Delivery**, contribuindo para a evolução dos times, priorização de backlogs, melhoria contínua de processos e entrega de valor ao negócio.
 
-Minha trajetória também inclui sólida experiência técnica em engenharia de software, arquitetura de soluções e desenvolvimento de sistemas de missão crítica, utilizando tecnologias como Java, Spring Boot, C/C++, PostgreSQL e DICOM 3.0, em setores como medicina ([veja um exemplo](http://www.mira.med.br/mplayer/)), posicionamento geoespacial, mineração, educação e segurança. (veja outros projetos meus abaixo, na sessão *Meus Projetos Pessoais*)
+Minha trajetória também inclui sólida experiência técnica em engenharia de software, arquitetura de soluções e desenvolvimento de sistemas de missão crítica, utilizando tecnologias como Java, Spring Boot, C/C++, PostgreSQL e DICOM 3.0, em setores como medicina ([veja um exemplo](http://www.mira.med.br/mplayer/)), posicionamento geoespacial, mineração, educação e segurança. (veja alguns projetos pessoais meus abaixo, na sessão *Meus Projetos Pessoais*)
 
 Atualmente, também estou aprofundando meus conhecimentos em Inteligência Artificial e desenvolvimento assistido por IA (*AI-Driven Development*), explorando novas formas de integrar IA ao ciclo de vida do desenvolvimento de software.
 
@@ -36,7 +36,7 @@ I am an IT professional with over 20 years of experience, focused on **Agile Del
 
 I am particularly interested in **Scrum Master, Product Owner, and Agile Delivery roles**, helping teams evolve, prioritize backlogs, continuously improve processes, and deliver business value.
 
-My background also includes extensive technical experience in software engineering, solution architecture, and mission-critical systems development, working with technologies such as Java, Spring Boot, C/C++, PostgreSQL, and DICOM 3.0 across healthcare ([see an example](http://www.mira.med.br/mplayer/)), geoespacial positioning, mining, education, and security sectors. (see my other projects below, in the *My Personal Projects* section)
+My background also includes extensive technical experience in software engineering, solution architecture, and mission-critical systems development, working with technologies such as Java, Spring Boot, C/C++, PostgreSQL, and DICOM 3.0 across healthcare ([see an example](http://www.mira.med.br/mplayer/)), geoespacial positioning, mining, education, and security sectors. (see my personal projects below, in the *My Personal Projects* section)
 
 I am also expanding my knowledge of Artificial Intelligence and AI-Driven Development, exploring new ways to integrate AI into the software development lifecycle.
 
