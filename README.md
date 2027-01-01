@@ -17,7 +17,7 @@ Atualmente, também estou aprofundando meus conhecimentos em Inteligência Artif
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ubaldomattos)
 [![Gmail](https://img.shields.io/badge/Gmail-Contact-red?logo=gmail)](mailto:ubaldohmattos@gmail.com)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-orange?logo=stackoverflow)](https://stackoverflow.com/users/1751115/ubaldo)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/tronksdeitauna)
+[![Twitter](https://img.shields.io/badge/-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/tronksdeitauna)
 
 <!-- [![Google Chat](https://img.shields.io/badge/Google_chat-procure:tronks%40gmail.com-0F9D58?logo=googlehangouts&logoColor=white)](https://chat.google.com/) -->
 
